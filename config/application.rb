@@ -28,5 +28,7 @@ module SessionsToDo
     config.generators do |g|
       g.test_framework nil
     end
+
+    config.active_storage.variant_processor = :disabled
   end
 end
