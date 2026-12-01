@@ -64,7 +64,7 @@ end
 
 gem "pg"
 
-gem "puma", ">= 5.0"
+gem "puma", "~> 8.0.3"
 gem "redis", ">= 4.0.1", "~> 5.0"
 gem "rack-cors"
 
