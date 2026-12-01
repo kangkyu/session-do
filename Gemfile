@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-ruby "3.4.10"
+ruby "3.4.13"
 
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem "rails", "~> 8.1.0"
@@ -48,6 +48,8 @@ group :development, :test do
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
   gem "brakeman", require: false
 
+  gem "bundler-audit", require: false
+
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
 
@@ -62,7 +64,7 @@ end
 
 gem "pg"
 
-gem "puma", ">= 5.0"
+gem "puma", "~> 8.0.3"
 gem "redis", ">= 4.0.1", "~> 5.0"
 gem "rack-cors"
 
